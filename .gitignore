@@ -53,3 +53,19 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+
+# Generated compiler files
+lex.yy.c
+parser.tab.c
+parser.tab.h
+parser.output
+mini_java
+mini_java.exe
+
+# Editor settings
+.vscode/
+
+# Build artifacts
+*.o
+*.exe
