@@ -1,48 +1,22 @@
-# Mini Java Compiler
+## Screenshots
 
-An academic compiler project developed using Flex, Bison,
-and C for a subset of the Java programming language.
+### Compiler Build
+![Build Success](screenshots/01_build_success.png)
 
-## Features
+### Lexical Analysis
+![Token List](screenshots/02_lexical_analysis.png)
 
-- Lexical Analysis
-- Syntax Analysis
-- Semantic Analysis
-- Symbol Table Management
-- Scope Management
-- Semantic Error Detection
-- Automated Testing
+### Valid Program
+![Valid Program](screenshots/03_valid_program.png)
 
-## Technologies
+### Lexical Error Detection
+![Lexical Error](screenshots/04_lexical_error.png)
 
-- C
-- Flex
-- Bison
-- GCC
-- MSYS2
-- Visual Studio Code
+### Syntax Error Detection
+![Syntax Error](screenshots/05_syntax_error.png)
 
-## Build
+### Semantic Error Detection
+![Semantic Error](screenshots/06_semantic_error.png)
 
-bash build.sh
-
-## Usage
-
-./mini_java.exe --tokens tests/01_valid.java
-
-./mini_java.exe --check tests/01_valid.java
-
-## Testing
-
-bash run_tests.sh
-
-## Academic Information
-
-- University: King Saud University
-- Course: Programming Languages
-- Project: Mini Java Compiler
-- Year: 2026
-
-## Author
-
-Abdulaziz Sufyani
+### Automated Testing Results
+![Test Results](screenshots/07_automated_tests.png)
